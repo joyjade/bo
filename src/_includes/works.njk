@@ -4,7 +4,7 @@
     {% if work.img %}<img class="{{ work.imgopt }}" src="/{{ work.img }}">{% endif %}  
     <h3>
       {% if work.label %}<span class="label">{{ work.label }}</span>{% endif %}  
-      <span class="highlight">{{ work.title }}<span>, <i>{{ work.publisher }}</i>
+      <span class="highlight">{{ work.title | safe }}<span>, <i>{{ work.publisher }}</i>
     </h3>
     <p>
       {{ work.preview | safe }}
@@ -18,12 +18,12 @@
   {% if work.img %}<img class="{{ work.imgopt }}" src="/{{ work.img }}">{% endif %}  
   <h3>
     {% if work.label %}
-      <span class="label">{{ work.label}}</span>
+      <span class="label">{{ work.label }}</span>
     {% endif %}  
     {% if work.url %}
-      <a href="{{ work.url }}">{{ work.title }}</a>
+      <a href="{{ work.url }}">{{ work.title | safe }}</a>
     {% else %}  
-      {{ work.title }}
+      {{ work.title | safe }}
     {% endif %}  
   </h3>
   <p>
@@ -41,9 +41,9 @@
   <h3>
     <span class="label">{{ work.label if work.label else work.date}}</span>
     {% if work.url %}
-      <a href="{{ work.url }}">{{ work.title }}</a>, {{ work.publisher }}
+      <a href="{{ work.url }}">{{ work.title | safe }}</a>, {{ work.publisher }}
     {% else %}  
-      <i>{{ work.title }}</i>, {{ work.publisher }}
+      <i>{{ work.title | safe }}</i>, {{ work.publisher }}
     {% endif %}  
   </h3>
   <p>
@@ -61,9 +61,9 @@
   <h3>
     <span class="label">{{ work.label if work.label else work.date}}</span>
     {% if work.url %}
-      <a href="{{ work.url }}">{{ work.title }}</a>, {{ work.publisher }}
+      <a href="{{ work.url }}">{{ work.title | safe }}</a>, {{ work.publisher }}
     {% else %}  
-      <i>{{ work.title }}</i>, {{ work.publisher }}
+      <i>{{ work.title | safe }}</i>, {{ work.publisher }}
     {% endif %}  
   </h3>
   <p>

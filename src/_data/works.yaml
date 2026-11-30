@@ -1,10 +1,9 @@
 ---
-  - title: one day, excerpts from CALYPSO
-    publisher: Piss Press
+  - title: one day
+    publisher: from Calypso, Piss Press
     type: published
-    label: forthcoming
-    url: 
-    img: 
+    url: https://issuesmagshop.com/en-us/products/piss-press-01?variant=52257450426669
+    img: assets/images/pisspress.png
     caption: 
     preview: When I took Na in, my dirt floor, I washed her hair with my mouth. What nefarious thick skin we had on, from our high immunity, from sucking every dish down.
     notes: 2025
@@ -13,10 +12,10 @@
     publisher: Club Rambutan
     type: published
     label: 
-    url: 
-    img: 
+    url: https://www.clubrambutan.com/product-page/pre-order-04-amygdala
+    img: assets/images/alhambra.jpg
     caption: 
-    preview: we shaved his head before ceremony </br> the coast was foamy
+    preview: once he held his sister while a wave </br> barreled overhead </br> unable to detect when to stand </br> she became vertiginous and indistinct 
     notes: 2025
   
   - title: day one
@@ -34,8 +33,6 @@
     type: published
     label: 
     url: https://www.visiblebinary.com/bo-hwang-hack
-    img: assets/images/pitiful_visiblebinary.jpg
-    imgopt: thumb
     caption: 
     preview: Drying was not an act of will but an act of environment, being at odds with it. We took to odds easily, not wanting damp hair or cold wind<a href="https://www.visiblebinary.com/bo-hwang-hack" class="ellipses-loader">...</a> 
     notes: Sept 2024
@@ -68,9 +65,10 @@
     preview: There aren’t quite seven balconies, now that I’ve seen the place. There is one true balcony<a href="https://readwildness.com/20/hwang-makon" class="ellipses-loader">...</a>
     notes: August 2019
 
-  - title: The pedestrian with Brian Alarcon and Neshat Sadatmansoori
+  - title: <i>The pedestrian</i> with Brian Alarcon and Neshat Sadatmansoori
     date: Friday, July 10th 2026 at 7pm
-    label: forthcoming
+    label: performance
+    img: assets/images/thepedestrian.webp
     venue: dear friend books, New York
     type: movement
     details: A performance for the release of Valerie Hsiung’s <i><a href="https://nightboat.org/book/the-pedestrian/">The pedestrian</a></i>.
@@ -78,6 +76,7 @@
   - title: "~a desert without time~"
     date: June 1, 2026
     label: lecture
+    img: assets/images/killarope.jpg
     venue: Summer Writing Program at the Jack Kerouac School of Disembodied Poetics, Naropa University
     type: movement
     details: Four Seasons in Four Performances
@@ -147,7 +146,7 @@
     img: assets/images/sudjud_3.jpg
     details:
 
-  - title: Alt-Nature
+  - title: Alt-Nature with remy malik and Brian Alarcon
     date: 03.18.24
     url: 
     label: performance
@@ -164,13 +163,13 @@
     img: assets/images/movement.jpg
     details: 
 
-  # - title: Calypso
-  #   date: Spring 2027
-  #   label: forthcoming
-  #   publisher: Changes Press
-  #   type: project
-  #   url: https://counterpathpress.org/abalonebo-hwang
-  #   details: Selected by Simone White for the Changes Book Prize
+  - title: <i>Calypso</i>
+    date: Spring 2027
+    label: forthcoming 2027
+    publisher: Changes Press
+    type: project
+    url: https://changes.press/2026-book-prize/
+    details: Selected by Simone White for the Changes Book Prize
 
 
   - title: abalone

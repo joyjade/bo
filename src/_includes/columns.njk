@@ -19,33 +19,24 @@
         {% endif %}  
       {% endfor %}
     </ul>
-    {% if status == "prelaunch" %}
-      <ul class="placeholder">
-        <li class="category"> </li>
-      </ul>
-      <ul class="placeholder">
-        <li class="category"> </li>
-      </ul>
-    {% else %}
-      <ul class="proj-col">
-        <li class="category">Writing, Projects</li>
-        <div class="sticky">
-        {% for work in works %}
-          {% if work.type == 'project' %}
-              {{ wks.project(work) }}
-          {% endif %}  
-        {% endfor %}
-        </div>
-      </ul>
-      <ul class="writ-col">
-        <li class="category"></li>
-        {% for work in works %}
-          {% if work.type == 'book' %}
-             {{ wks.book(work) }}
-          {% endif %}  
-        {% endfor %}
-      </ul>
-    {% endif %}
+    <ul class="proj-col">
+      <li class="category">Books, Projects</li>
+      <div class="sticky">
+      {% for work in works %}
+        {% if work.type == 'project' %}
+            {{ wks.project(work) }}
+        {% endif %}  
+      {% endfor %}
+      </div>
+    </ul>
+    <ul class="writ-col">
+      <li class="category"></li>
+      {% for work in works %}
+        {% if work.type == 'book' %}
+            {{ wks.book(work) }}
+        {% endif %}  
+      {% endfor %}
+    </ul>
   </section>
 
 
